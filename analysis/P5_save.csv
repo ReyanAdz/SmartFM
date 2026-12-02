@@ -1,0 +1,37 @@
+participant,block,mode,scenario,trial,file,intended_folder,saved_folder,saved_matches_intended,pred_top1,pred_top1_correct,pred_in_top3,saved_via,suggestion_rank_used,time_ms,clicks,folders_opened,sidebar_clicks,pathbar_clicks,back_clicks,forward_clicks,selections,distinct_folders_visited
+3,1,manual,student,1,Shift_Schedule_Oct.xlsx,Work/Café Shifts,Work/Café Shifts,1,Work/Café Shifts,1,1,current_folder,,11156,5,2,0,0,0,0,2,2
+3,1,manual,student,2,Hotel_Booking_Vancouver.pdf,Personal/Travel,Personal/Travel,1,Courses/BIOL 210/Labs,0,0,current_folder,,8704,6,2,0,0,0,0,2,2
+3,1,manual,student,3,Phone_Bill_October.pdf,Personal/Finances,Personal/Finances,1,Personal/Finances,1,1,current_folder,,11682,8,3,0,0,1,0,3,3
+3,1,manual,student,4,Resume_Updated_Nov.docx,Work/Resume,Work/Resume,1,Work/Resume,1,1,current_folder,,5618,5,2,0,0,0,0,2,2
+3,1,manual,student,5,BIOL210_Week5_Notes.docx,Courses/BIOL 210/Lecture Notes,Courses/BIOL 210/Lecture Notes,1,Courses/BIOL 210/Lecture Notes,1,1,current_folder,,7011,7,3,0,0,0,0,3,3
+3,1,manual,student,6,MATH152_Assignment3.pdf,Courses/MATH 152/Assignments,Courses/MATH 152/Assignments,1,Courses/MATH 152/Assignments,1,1,current_folder,,7329,7,3,0,0,0,0,3,3
+3,1,manual,student,7,Paystub_2026_10.pdf,Work/Pay Stubs,Work/Pay Stubs,1,Work/Pay Stubs,1,1,current_folder,,4614,5,2,0,0,0,0,2,2
+3,1,manual,student,8,IMG_2045.jpg,Personal/Photos,Personal/Photos,1,Personal/Photos,1,1,current_folder,,4946,5,2,0,0,0,0,2,2
+3,1,manual,student,9,BIOL210_Lab3_Report.pdf,Courses/BIOL 210/Labs,Courses/BIOL 210/Labs,1,Courses/BIOL 210/Labs,1,1,current_folder,,6779,7,3,0,0,0,0,3,3
+3,1,manual,student,10,Primary_Sources_Reading_HIST105.pdf,Courses/HIST 105/Readings,Courses/HIST 105/Readings,1,Courses/HIST 105/Readings,1,1,current_folder,,7547,7,3,0,0,0,0,3,3
+3,1,manual,student,11,HIST105_Essay2_Draft.docx,Courses/HIST 105/Essays,Courses/HIST 105/Essays,1,Courses/HIST 105/Essays,1,1,current_folder,,8045,7,3,0,0,0,0,3,3
+3,1,manual,student,12,MATH152_Final_Practice.pdf,Courses/MATH 152/Exam Prep,Courses/MATH 152/Exam Prep,1,Courses/MATH 152/Exam Prep,1,1,current_folder,,7513,7,3,0,0,0,0,3,3
+3,2,suggested,photographer,1,HarborBakery_Shoot2_014.jpg,Clients/Harbor Bakery/Shoots,Clients/Harbor Bakery/Shoots,1,Clients/Harbor Bakery/Shoots,1,1,suggestion,1,7080,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,2,Invoice_0033.pdf,Business/Invoices,Business/Invoices,1,Business/Invoices,1,1,suggestion,1,4925,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,3,Pinewood_Reception_FirstDance.jpg,Clients/Pinewood Wedding/Reception,Clients/Pinewood Wedding/Reception,1,Clients/Pinewood Wedding/Reception,1,1,suggestion,1,7647,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,4,Equipment_Tripod_Receipt.pdf,Business/Equipment,Business/Equipment,1,Business/Equipment,1,1,suggestion,1,3929,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,5,Tax_Receipts_2026.pdf,Business/Taxes,Business/Taxes,1,Business/Taxes,1,1,suggestion,1,2462,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,6,Oil_Change_Quote.pdf,Personal/Car,Personal/Car,1,Personal/Car,1,1,suggestion,1,3046,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,7,HarborBakery_Contract_Signed.pdf,Clients/Harbor Bakery/Contract,Clients/Harbor Bakery/Contract,1,Clients/Harbor Bakery/Contract,1,1,suggestion,1,2897,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,8,Pinewood_Ceremony_Vows_022.jpg,Clients/Pinewood Wedding/Ceremony,Clients/Pinewood Wedding/Ceremony,1,Clients/Pinewood Wedding/Ceremony,1,1,suggestion,1,7210,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,9,Lumen_Brief_Winter_Campaign.docx,Clients/Lumen Studio/Briefs,Clients/Lumen Studio/Briefs,1,Clients/Lumen Studio/Briefs,1,1,suggestion,1,4645,2,0,0,0,0,0,0,0
+3,2,suggested,photographer,10,Lumen_Product_Photo_Lamp.jpg,Clients/Lumen Studio/Product Photos,Clients/Lumen Studio/Product Photos,1,Clients/Lumen Studio/Product Photos,1,1,suggestion,1,2280,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,11,Weekly_Meal_Plan.docx,Personal/Recipes,Personal/Recipes,1,Clients/Lumen Studio/Briefs,0,1,suggestion,2,2529,1,0,0,0,0,0,0,0
+3,2,suggested,photographer,12,IMG_3478.jpg,Personal/Family Photos,Personal/Family Photos,1,Personal/Family Photos,1,1,suggestion,1,4111,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,1,CharityRun_Route_10K.pdf,Events/Charity Run/Routes,Events/Charity Run/Routes,1,Events/Charity Run/Routes,1,1,auto,1,3144,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,2,Budget_Q4_Update.xlsx,Admin/Budget,Admin/Budget,1,Admin/Budget,1,1,auto,1,4194,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,3,BookDrive_Donations_Nov.xlsx,Events/Book Drive/Donations,Events/Book Drive/Donations,1,Events/Book Drive/Donations,1,1,auto,1,2179,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,4,BookDrive_Flyer_Library.png,Events/Book Drive/Flyers,Events/Book Drive/Flyers,1,Events/Book Drive/Flyers,1,1,auto,1,1199,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,5,Sponsor_Thank_You_Letter.docx,Admin/Sponsors,Admin/Sponsors,1,Admin/Sponsors,1,1,auto,1,2178,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,6,Minutes_Nov_Meeting.docx,Admin/Meeting Minutes,Admin/Meeting Minutes,1,Admin/Meeting Minutes,1,1,auto,1,2213,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,7,Internet_Bill_Oct.pdf,Personal/Home,Personal/Home,1,Personal/Home,1,1,auto,1,1249,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,8,Yoga_Class_Schedule.pdf,Personal/Gym,Personal/Home,0,Personal/Home,0,1,auto,1,1413,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,9,CharityRun_Late_Registrations.xlsx,Events/Charity Run/Registrations,Events/Charity Run/Registrations,1,Events/Charity Run/Registrations,1,1,auto,1,1363,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,10,SpringFair_Vendor_Payments.xlsx,Events/Spring Fair/Vendors,Events/Spring Fair/Vendors,1,Events/Spring Fair/Vendors,1,1,auto,1,1479,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,11,IMG_5604.jpg,Personal/Photos,Personal/Photos,1,Personal/Photos,1,1,auto,1,880,1,0,0,0,0,0,0,0
+3,3,automatic,organizer,12,SpringFair_Poster_Final.png,Events/Spring Fair/Posters,Events/Spring Fair/Posters,1,Events/Spring Fair/Posters,1,1,auto,1,1429,1,0,0,0,0,0,0,0

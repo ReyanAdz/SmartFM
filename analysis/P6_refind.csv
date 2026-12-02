@@ -1,0 +1,19 @@
+participant,block,mode,scenario,trial,file,saved_folder,saved_matches_intended,success,gave_up,timed_out,time_ms,clicks,folders_opened,wrong_folders_entered,sidebar_clicks,pathbar_clicks,back_clicks,forward_clicks,wrong_file_opens
+5,1,automatic,student,1,Paystub_2026_10.pdf,Work/Pay Stubs,1,1,0,0,7314,6,2,0,0,0,0,0,0
+5,1,automatic,student,2,BIOL210_Lab3_Report.pdf,Courses/BIOL 210/Labs,1,1,0,0,10943,10,3,0,0,0,0,0,0
+5,1,automatic,student,3,BIOL210_Week5_Notes.docx,Courses/BIOL 210/Lecture Notes,1,1,0,0,9747,8,3,0,0,0,0,0,0
+5,1,automatic,student,4,Hotel_Booking_Vancouver.pdf,Courses/HIST 105/Readings,0,0,0,1,60011,57,19,29,0,0,17,0,0
+5,1,automatic,student,5,MATH152_Final_Practice.pdf,Courses/MATH 152/Exam Prep,1,1,0,0,23865,22,7,6,0,0,4,0,1
+5,1,automatic,student,6,Phone_Bill_October.pdf,Personal/Finances,1,1,0,0,5299,6,2,0,0,0,0,0,0
+5,2,manual,photographer,1,Pinewood_Ceremony_Vows_022.jpg,Clients/Pinewood Wedding/Ceremony,1,1,0,0,8583,9,3,0,0,0,0,0,0
+5,2,manual,photographer,2,IMG_3478.jpg,Personal/Family Photos,1,1,0,0,5677,6,2,0,0,0,0,0,0
+5,2,manual,photographer,3,HarborBakery_Shoot2_014.jpg,Clients/Harbor Bakery/Shoots,1,1,0,0,7548,8,3,0,0,0,0,0,0
+5,2,manual,photographer,4,Pinewood_Reception_FirstDance.jpg,Clients/Pinewood Wedding/Reception,1,1,0,0,6180,8,3,0,0,0,0,0,0
+5,2,manual,photographer,5,Invoice_0033.pdf,Business/Invoices,1,1,0,0,10232,7,2,0,0,0,0,0,0
+5,2,manual,photographer,6,Oil_Change_Quote.pdf,Personal/Car,1,1,0,0,4148,6,2,0,0,0,0,0,0
+5,3,suggested,organizer,1,Budget_Q4_Update.xlsx,Admin/Budget,1,1,0,0,9716,6,2,0,0,0,0,0,0
+5,3,suggested,organizer,2,CharityRun_Route_10K.pdf,Events/Charity Run/Routes,1,1,0,0,7465,8,3,0,0,0,0,0,0
+5,3,suggested,organizer,3,SpringFair_Poster_Final.png,Events/Spring Fair/Posters,1,1,0,0,8663,8,3,0,0,0,0,0,0
+5,3,suggested,organizer,4,CharityRun_Late_Registrations.xlsx,Events/Charity Run/Registrations,1,1,0,0,6881,8,3,0,0,0,0,0,0
+5,3,suggested,organizer,5,Yoga_Class_Schedule.pdf,Personal/Gym,1,1,0,0,3548,6,2,0,0,0,0,0,0
+5,3,suggested,organizer,6,BookDrive_Flyer_Library.png,Events/Book Drive/Flyers,1,1,0,0,10031,9,3,0,0,0,0,0,0

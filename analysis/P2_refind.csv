@@ -1,0 +1,19 @@
+participant,block,mode,scenario,trial,file,saved_folder,saved_matches_intended,success,gave_up,timed_out,time_ms,clicks,folders_opened,wrong_folders_entered,sidebar_clicks,pathbar_clicks,back_clicks,forward_clicks,wrong_file_opens
+1,1,manual,student,1,HIST105_Essay2_Draft.docx,Courses/HIST 105/Essays,1,1,0,0,9299,8,3,0,0,0,0,0,0
+1,1,manual,student,2,Primary_Sources_Reading_HIST105.pdf,Courses/HIST 105/Readings,1,1,0,0,12444,10,3,0,0,0,0,0,0
+1,1,manual,student,3,BIOL210_Lab3_Report.pdf,Courses/BIOL 210/Labs,1,1,0,0,6746,8,3,0,0,0,0,0,0
+1,1,manual,student,4,Shift_Schedule_Oct.xlsx,Work/Café Shifts,1,1,0,0,8284,7,2,0,0,0,0,0,0
+1,1,manual,student,5,BIOL210_Week5_Notes.docx,Courses/BIOL 210/Lecture Notes,1,1,0,0,7215,8,3,0,0,0,0,0,0
+1,1,manual,student,6,Phone_Bill_October.pdf,Personal/Finances,1,1,0,0,4647,6,2,0,0,0,0,0,0
+1,2,suggested,photographer,1,IMG_3478.jpg,Personal/Family Photos,1,1,0,0,17900,7,2,0,0,0,0,0,0
+1,2,suggested,photographer,2,Weekly_Meal_Plan.docx,Personal/Recipes,1,1,0,0,9748,7,2,0,0,0,0,0,0
+1,2,suggested,photographer,3,Lumen_Brief_Winter_Campaign.docx,Clients/Lumen Studio/Product Photos,0,1,0,0,14599,12,4,1,0,0,1,0,0
+1,2,suggested,photographer,4,Invoice_0033.pdf,Business/Invoices,1,1,0,0,14063,6,2,0,0,0,0,0,0
+1,2,suggested,photographer,5,HarborBakery_Shoot2_014.jpg,Clients/Harbor Bakery/Shoots,1,1,0,0,11499,8,3,0,0,0,0,0,0
+1,2,suggested,photographer,6,Equipment_Tripod_Receipt.pdf,Business/Equipment,1,1,0,0,9414,7,2,0,0,0,0,0,0
+1,3,automatic,organizer,1,CharityRun_Late_Registrations.xlsx,Events/Charity Run/Registrations,1,1,0,0,10517,8,3,0,0,0,0,0,0
+1,3,automatic,organizer,2,Internet_Bill_Oct.pdf,Personal/Home,1,1,0,0,12996,6,2,0,0,0,0,0,0
+1,3,automatic,organizer,3,SpringFair_Vendor_Payments.xlsx,Events/Spring Fair/Vendors,1,1,0,0,37782,10,3,0,0,0,0,0,0
+1,3,automatic,organizer,4,BookDrive_Donations_Nov.xlsx,Events/Book Drive/Donations,1,1,0,0,7447,8,3,0,0,0,0,0,0
+1,3,automatic,organizer,5,SpringFair_Poster_Final.png,Events/Spring Fair/Posters,1,1,0,0,11014,11,3,0,0,0,0,0,0
+1,3,automatic,organizer,6,Yoga_Class_Schedule.pdf,Events/Charity Run/Routes,0,0,0,1,60008,43,14,15,0,0,13,0,0

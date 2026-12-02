@@ -1,0 +1,19 @@
+participant,block,mode,scenario,trial,file,saved_folder,saved_matches_intended,success,gave_up,timed_out,time_ms,clicks,folders_opened,wrong_folders_entered,sidebar_clicks,pathbar_clicks,back_clicks,forward_clicks,wrong_file_opens
+4,1,suggested,student,1,MATH152_Final_Practice.pdf,Courses/MATH 152/Exam Prep,1,1,0,0,15869,11,3,0,0,0,0,0,0
+4,1,suggested,student,2,MATH152_Assignment3.pdf,Courses/MATH 152/Assignments,1,1,0,0,10373,11,3,0,0,0,0,0,0
+4,1,suggested,student,3,Paystub_2026_10.pdf,Work/Pay Stubs,1,1,0,0,7531,6,2,0,0,0,0,0,0
+4,1,suggested,student,4,BIOL210_Week5_Notes.docx,Courses/BIOL 210/Lecture Notes,1,1,0,0,18166,8,3,0,0,0,0,0,0
+4,1,suggested,student,5,Resume_Updated_Nov.docx,Work/Resume,1,1,0,0,21198,17,4,3,0,0,2,0,0
+4,1,suggested,student,6,BIOL210_Lab3_Report.pdf,Courses/BIOL 210/Labs,1,1,0,0,13466,10,3,0,0,0,0,0,0
+4,2,automatic,photographer,1,Tax_Receipts_2026.pdf,Business/Taxes,1,1,0,0,14065,11,3,1,0,0,1,0,0
+4,2,automatic,photographer,2,Equipment_Tripod_Receipt.pdf,Business/Equipment,1,1,0,0,11430,11,3,1,0,0,1,0,0
+4,2,automatic,photographer,3,Pinewood_Reception_FirstDance.jpg,Clients/Pinewood Wedding/Reception,1,1,0,0,11131,11,3,0,0,0,0,0,0
+4,2,automatic,photographer,4,Weekly_Meal_Plan.docx,Clients/Lumen Studio/Briefs,0,1,0,0,44949,50,16,18,0,0,13,0,0
+4,2,automatic,photographer,5,HarborBakery_Contract_Signed.pdf,Clients/Harbor Bakery/Contract,1,1,0,0,18815,13,4,1,0,0,1,0,0
+4,2,automatic,photographer,6,Invoice_0033.pdf,Business/Invoices,1,1,0,0,9997,11,3,1,0,0,1,0,0
+4,3,manual,organizer,1,Sponsor_Thank_You_Letter.docx,Admin/Sponsors,1,1,0,0,11283,11,3,1,0,0,1,0,0
+4,3,manual,organizer,2,BookDrive_Flyer_Library.png,Events/Book Drive/Flyers,1,1,0,0,12111,12,3,0,0,0,0,0,0
+4,3,manual,organizer,3,CharityRun_Route_10K.pdf,Events/Charity Run/Routes,1,1,0,0,7328,8,3,0,0,0,0,0,0
+4,3,manual,organizer,4,SpringFair_Vendor_Payments.xlsx,Events/Spring Fair/Vendors,1,1,0,0,9278,8,3,0,0,0,0,0,0
+4,3,manual,organizer,5,Budget_Q4_Update.xlsx,Admin/Budget,1,1,0,0,6865,6,2,0,0,0,0,0,0
+4,3,manual,organizer,6,Yoga_Class_Schedule.pdf,Personal/Gym,1,1,0,0,6147,6,2,0,0,0,0,0,0

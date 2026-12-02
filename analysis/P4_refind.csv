@@ -1,0 +1,19 @@
+participant,block,mode,scenario,trial,file,saved_folder,saved_matches_intended,success,gave_up,timed_out,time_ms,clicks,folders_opened,wrong_folders_entered,sidebar_clicks,pathbar_clicks,back_clicks,forward_clicks,wrong_file_opens
+1,1,manual,student,1,BIOL210_Week5_Notes.docx,Personal/Finances,0,0,1,0,34636,25,5,10,1,0,4,0,2
+1,1,manual,student,2,MATH152_Assignment3.pdf,Downloads,0,0,1,0,10110,7,3,3,0,0,0,0,0
+1,1,manual,student,3,Paystub_2026_10.pdf,Work/Resume,0,0,1,0,6633,5,2,1,0,0,0,0,0
+1,1,manual,student,4,MATH152_Final_Practice.pdf,Work/Pay Stubs,0,0,1,0,9116,7,3,3,0,0,0,0,0
+1,1,manual,student,5,Phone_Bill_October.pdf,Courses/BIOL 210/Labs,0,0,1,0,9250,5,2,2,0,0,0,0,0
+1,1,manual,student,6,Shift_Schedule_Oct.xlsx,Courses/MATH 152,0,0,1,0,6516,5,2,2,0,0,0,0,0
+1,2,automatic,photographer,1,HarborBakery_Shoot2_014.jpg,Clients/Harbor Bakery/Shoots,1,1,0,0,13117,13,4,0,0,0,1,0,0
+1,2,automatic,photographer,2,IMG_3478.jpg,Personal/Family Photos,1,1,0,0,36379,31,8,11,4,0,7,0,0
+1,2,automatic,photographer,3,Pinewood_Reception_FirstDance.jpg,Clients/Pinewood Wedding/Reception,1,1,0,0,8992,8,3,0,0,0,0,0,0
+1,2,automatic,photographer,4,Pinewood_Ceremony_Vows_022.jpg,Clients/Pinewood Wedding/Ceremony,1,1,0,0,6264,8,3,0,0,0,0,0,0
+1,2,automatic,photographer,5,Weekly_Meal_Plan.docx,Clients/Lumen Studio/Briefs,0,0,1,0,47935,55,18,20,0,0,16,0,0
+1,2,automatic,photographer,6,Lumen_Brief_Winter_Campaign.docx,Clients/Lumen Studio/Briefs,1,1,0,0,8197,9,3,0,0,0,0,0,0
+1,3,suggested,organizer,1,CharityRun_Late_Registrations.xlsx,,0,1,0,0,2833,2,0,0,0,0,0,0,0
+1,3,suggested,organizer,2,IMG_5604.jpg,,0,1,0,0,1596,2,0,0,0,0,0,0,0
+1,3,suggested,organizer,3,BookDrive_Donations_Nov.xlsx,,0,1,0,0,2899,2,0,0,0,0,0,0,0
+1,3,suggested,organizer,4,SpringFair_Vendor_Payments.xlsx,,0,1,0,0,2547,2,0,0,0,0,0,0,0
+1,3,suggested,organizer,5,SpringFair_Poster_Final.png,,0,1,0,0,1764,2,0,0,0,0,0,0,0
+1,3,suggested,organizer,6,Internet_Bill_Oct.pdf,,0,1,0,0,2147,2,0,0,0,0,0,0,0
